@@ -36,8 +36,11 @@ Feature	Description
 🚀 How to Run
 
 sudo apt update
+
 sudo apt install python3 python3-pip python3-tk whois -y
+
 pip3 install reportlab requests python-whois cryptography
+
 python3 vulnhunter-elite.py
 
 
